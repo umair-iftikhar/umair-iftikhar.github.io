@@ -1,5 +1,5 @@
 ---
-title: Early Safe
+title: "Early Safe"
 parent: Idea Vault
 nav_order: 1
 permalink: /ideas/early-safe/
@@ -9,38 +9,65 @@ permalink: /ideas/early-safe/
 {: .fs-9 }
 
 {: .idea }
-Timely alerts to safeguard lives and assets during disasters.
+Timely alerts to safeguard lives and assets during floods and disasters.
 
-An effective Early Warning System (EWS) ensures that accurate, reliable, actionable, and understandable information reaches everyone who needs it in the right way and in time for them to take action to protect themselves and other people, their assets, and their livelihoods.
+| | |
+|:--|:--|
+| **Idea started** | First built in 2014 (Faisalabad) · Revived September 2022 |
+| **How old** | 12 years ago (as of 2026) |
+| **How sure is this date?** | High. The 2022 proposal and my outreach email both say the first system was built in 2014; the 2022 documents are dated 14 Sep 2022 and quote the UN Secretary-General's 10 Sep 2022 tweet on the Pakistan floods. |
+| **With** | — |
+| **Category** | GovTech · Disaster Management · Public Safety |
+| **Status** | Built in 2014 and stopped after the Commissioner was transferred. Re-proposed in 2022; no government support yet. |
 
-## Introduction
+---
 
-Floods are the most common and widespread natural extreme weather event. When the water level surge submerges dry lands, it is termed a flood. Quickly or gradually the water level surges from a few inches to several feet. This can happen in various ways. Most common is when rivers or streams overflow beyond their banks, Excessive rain, a ruptured dam or levee, rapid and excessive ice melting in the mountains, or an overwhelmed river that can’t hold the water in its bank due to some beaver dam and spread its water over the adjacent land, which is called a floodplain.
+## The problem
 
-According to reports from the World Meteorological Organization, approximately 70% of all disasters occurring in the world are related to hydro-meteorological events. Among these natural disasters, flood probably is one of the most catastrophic, affecting people across the globe.
+During the 2022 floods many people were hit by water while they were asleep. News stories showed families who woke up after part of their home was already gone. The main gap was not data but **delivery**: people were not informed on time.
 
-Early warning systems for floods are an important component of natural disaster risk management strategies. The system uses data from sensors to measure water level surges in local water basins (rivers, lakes) or flood defenses (dikes, dams, embankments) to forecast alerts for a potential flood event. The early Warning System for floods evolved about 2 to 3 decades ago.
+Floods are the most common and widespread extreme weather event. The World Meteorological Organization reports that about 70% of all disasters in the world are hydro-meteorological, and floods are among the most destructive.
 
-Back then it’s been understood that a system is required to generate and disseminate timely and meaningful warning information, to alert individuals, communities, and organizations that are going to be affected by floods, and to prepare and act appropriately in sufficient ways to save lives and resources.
+## The idea
 
-## Description
+An **Early Warning System (EWS)** makes sure that accurate, reliable, actionable and understandable information reaches everyone who needs it, in time for them to protect themselves, their families, their assets and their livelihoods.
 
-Early warning systems are an important component of disaster risk management strategies. In contrast to flood forecasting systems, which assess flood risk, the main purpose of early warning systems is to issue warnings when a flood is imminent or already occurring.
+The system:
 
-Early warning systems for floods comprise four interrelated elements:
+1. **Collects data** from flood departments: Flood Forecasting Division (FFD Lahore), Pakistan Meteorological Department, Federal Flood Commission and other sources.
+2. **Processes the data** with a 24/7 Warning Analysis Team (v1) and later an approval and alert-ranking system with an online data submission portal (v2).
+3. **Issues warnings** to the people and departments who must act: local volunteers, NGOs working in the area, rescue services, police, local government bodies and local media.
 
-1. assessments and knowledge of flood risks in the area,
-2. local hazard monitoring (forecasts) and warning service,
-3. flood risk dissemination and communication service, and for community response capabilities.
+In the 2022 version we automated the first step: the system read data from the FFD Lahore website and created alerts from it automatically.
 
-This multifunctional system improves community preparedness for extreme weather events such as floods, in terms of both warning and increasing understanding of risks and appropriate flood responses. This minimizes safety and infrastructure threats. As part of the warning, the system provides a prediction of the scale, timing, location, and likely damages of the impending flood.
+## The four elements of a flood early warning system
 
-The system uses data from sensors to measure water levels at strategic points in local water basins (rivers, lakes) or flood defenses (dikes, dams, embankments) to forecast a potential flood event. The current increase in the number and degree of extreme weather events such as floods make this technology important for climate change adaptation.
+- **Risk knowledge:** collect and share data, figures and maps on flood risk and vulnerability in each area.
+- **Monitoring and warning service:** water-level sensors at key points in rivers, lakes, dams and embankments, linked to a central database, with the best available forecasting models.
+- **Dissemination and communication:** clear roles for media, government institutions and NGOs; improve local telecom coverage where needed.
+- **Response capability:** education through information centres and training so communities know what to do when a warning comes.
 
-Implementation Effective governance arrangements supported by political commitments should be established to maintain the early warning systems’ four elements. All stakeholders, including local communities, local and national government, international bodies, NGOs, the private sector and the scientific/technical community should be involved in the planning phase. Roles and responsibilities for system management and maintenance should be agreed upon, and necessary staff training should be completed prior to implementation.
+## Benefits
 
-## Implementation of each element
+- Timely notice before gated dam releases, reducing damage to communities and ecosystems.
+- Fewer deaths, injuries and health risks; less damage to infrastructure.
+- Lower post-flood rehabilitation and rebuilding costs.
+- Warnings can reach phones directly, including vulnerable groups.
 
-**Risk knowledge:** Establish a system/agreement to collect and share data, figures, maps, etc. on flood risks and vulnerability in the area.
+**Barriers I noted:** weak telecom networks in remote areas, false alarms from uncertain forecasts, and limited real-time data.
 
-**Monitoring and warning service:** Establish sensors measuring water levels at relevant sites in local waterways and link them to the local database. The best available data and models should be chosen for forecasting systems.
+## Reference I studied
+
+Sahana Alerting and Messaging Broker (SAMBRO), an open-source, CAP-standard (Common Alerting Protocol) platform for all-hazard, all-media warnings.
+
+## Where I planned to implement it
+
+- **2014: Commissioner Office Faisalabad.** On the orders of the Chief Minister Punjab, the Commissioner Faisalabad asked for an early warning system for monsoon floods. Panah Pakistan and Computer Masters Pakistan built it and handed it to the administration. It stopped after the Commissioner was transferred.
+- **September 2022: Prime Minister of Pakistan.** After the 2022 floods I prepared a full proposal (Version 1.0) for the Prime Minister's office, submitted through Panah Pakistan.
+- **September 2022: Public campaign.** Started an online petition on change.org (`change.org/early-safe`) and emailed YouTube creators asking them to promote the cause so media and government would notice.
+- **2022: Pitch deck "EarlySafe"**, an Early Warning System for Flood, Monsoon and Emergencies, Version 1.0.
+
+## Related ideas
+
+- [Smart City LoRaWAN Network]({{ site.baseurl }}/ideas/smart-city-lorawan/)
+- [Child Missing & Found]({{ site.baseurl }}/ideas/child-missing-found/)
